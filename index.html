@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ikea</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .top-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: white;
+            padding: 20px 20px;
+            border-bottom: 1px solid whitesmoke;
+        }
+
+        .icons {
+            padding-right: 15px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .icons img {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+
+        .search-area {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            color: rgb(206, 203, 203);
+        }
+
+        .search-bar {
+            margin-left: 10px;
+            position: relative;
+            width: 550px;
+        }
+
+        .search-bar input {
+            width: 100%;
+            padding: 8px 35px 8px 35px;
+            border: none;
+            border-radius: 25px;
+            font-size: 14px;
+            background-color: rgb(240, 240, 240);
+            box-sizing: border-box;
+        }
+
+        .search-bar .search-icon {
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+
+        .search-bar .cam-icon {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+
+        .ikea-logo {
+            margin-left: 20px;
+            width: 80px;
+            height: auto;
+        }
+
+        nav {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            margin-left: 10px;
+            margin-top: 20px;
+        }
+
+        .navbar label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            color: grey;
+            cursor: pointer;
+            padding: 10px 15px;
+        }
+
+        .navbar label img {
+            width: 18px;
+            height: 18px;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            margin-left: 30px;
+        }
+
+        .nav-links input[type="radio"] {
+            display: none;
+        }
+
+        .nav-links label {
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            color: grey;
+            padding-bottom: 8px;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links label:hover {
+            color: rgb(1, 1, 173);
+        }
+
+        .nav-links input[type="radio"]:checked+label {
+            color: rgb(1, 1, 173);
+            border-bottom: 3px solid rgb(1, 1, 173);
+        }
+
+        .catergory-sec {
+            background-color: white;
+            padding: 15px 20px;
+            border-top: 1px solid whitesmoke;
+            overflow-x: auto;
+            white-space: nowrap;
+        }
+
+        .con-scroll a {
+            display: inline-block;
+            text-align: center;
+            margin-right: 10px;
+            text-decoration: none;
+            color: black;
+        }
+
+        .con-scroll img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: transform 0.2s ease;
+            cursor: pointer;
+            border: 1px solid gainsboro;
+        }
+
+        .con-scroll img:hover {
+            transform: scale(1.05);
+            border-color: rgb(1, 1, 173);
+        }
+
+        .con-scroll p {
+            margin-top: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            color: black;
+            text-align: center;
+        }
+
+        .hero-section {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px 0;
+            background-color: white;
+        }
+
+        .hero-img {
+            width: 45%;
+            height: auto;
+            border-radius: 12px;
+            object-fit: cover;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .hero-img:hover {
+            transform: scale(1.03);
+        }
+
+        .foot-s {
+            background-color: lightgray;
+            text-align: right;
+            padding: 20px 20px;
+            font-size: 14px;
+            color: black;
+            border-top: 1px solid lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="top-header">
+
+        <div class="search-area">
+            <img src="./Pictures/Ikea_logo.svg.png" alt="Ikea logo" class="ikea-logo">
+
+            <div class="search-bar">
+                <img src="https://cdn-icons-png.flaticon.com/512/622/622669.png" class="search-icon" alt="search icon">
+                <input type="text" placeholder="Vad letar du efter?">
+                <img src="./Pictures/camera.png" class="cam-icon" alt="camera icon">
+            </div>
+        </div>
+
+        <div class="icons">
+            <img src="https://cdn-icons-png.flaticon.com/512/456/456212.png" alt="log in">
+            <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" alt="wishlist">
+            <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" alt="shopping cart">
+        </div>
+
+    </header>
+
+    <nav class="navbar">
+        <div class="nav-links">
+            <input type="radio" id="rum" name="nav" checked>
+            <label for="rum">
+                <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="house icon">
+                Handla efter rum
+            </label>
+
+            <input type="radio" id="produkter" name="nav">
+            <label for="produkter">
+                <img src="./Pictures/icons8-shopping-bag-50.png" alt="cart icon">
+                Produkter
+            </label>
+
+            <input type="radio" id="trender" name="nav">
+            <label for="trender">Trender & inspiration</label>
+
+            <input type="radio" id="erbjudanden" name="nav">
+            <label for="erbjudanden">Erbjudanden & Second hand</label>
+
+            <input type="radio" id="handla" name="nav">
+            <label for="handla">Handla på IKEA</label>
+
+            <input type="radio" id="planering" name="nav">
+            <label for="planering">Planering</label>
+
+            <input type="radio" id="foretag" name="nav">
+            <label for="foretag">IKEA för företag</label>
+        </div>
+    </nav>
+
+    <main>
+        <div class="catergory-sec">
+            <div class="con-scroll">
+                <a href="#">
+                    <img src="./Pictures/nytt.webp" alt="Nyheter">
+                    <p>Nyheter</p>
+                </a>
+                <a href="#">
+                    <img src="./Pictures/Hudson-soffa-tyg-orinocco-24-mole-1.jpg" alt="Sängar & madrasser">
+                    <p>Sängar & madrasser</p>
+                </a>
+                <a href="#">
+                    <img src="./Pictures/210078119-371736798-11453-org.jpg" alt="Textiller">
+                    <p>Textiller</p>
+                </a>
+                <a href="#">
+                    <img src="./Pictures/hydroponisk-odlingslador-robotgarden-01.jpg" alt="Växter & odling">
+                    <p>Växter & odling</p>
+                </a>
+                <a href="#">
+                    <img src="./Pictures/Skärmbild 2025-10-29 185500.png" alt="Inredning">
+                    <p>Inredning</p>
+                </a>
+                <a href="#">
+                    <img src="./Pictures/trädgårdsmöbler.png" alt="Trädgårdsmöbler">
+                    <p>Trädgårdsmöbler</p>
+                </a>
+                <a href="#">
+                    <img src="./Pictures/soffor.png" alt="Soffor & fåtöljer">
+                    <p>Soffor & fåtöljer</p>
+                </a>
+                <a href="#">
+                    <img src="./Pictures/dekoration.png" alt="Dekoration & Prydnader">
+                    <p>Dekoration & Prydnader</p>
+                </a>
+                <a href="#">
+                    <img src="./Pictures/förvaring.png" alt="Förvaring">
+                    <p>Förvaring</p>
+                </a>
+                <a href="#">
+                    <img src="https://picsum.photos/200/300" alt="random category">
+                    <p>Kategori</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-section">
+            <img src="./Pictures/cozy-terrace-2021-08-27-09-59-08-utc-scaled.jpg" alt="terrace picture" class="hero-img">
+            <img src="./Pictures/stor bild 2.png" alt="bedroom picture" class="hero-img">
+        </div>
+    </main>
+
+    <footer class="foot-s">
+        <p>2025 IKEA</p>
+    </footer>
+
+</body>
+
+</html>
